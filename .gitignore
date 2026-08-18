@@ -1,0 +1,16 @@
+# Machine-local configuration and generated workflow files
+config.json
+generated/
+
+# Research state and user-specific output
+data/
+reports/
+outputs/
+youtube-summaries/
+youtube-search-state.json
+youtube-shortcut-armed.json
+
+# Local tooling
+.DS_Store
+Thumbs.db
+*.log
